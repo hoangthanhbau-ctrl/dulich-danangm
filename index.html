@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Du lịch Đà Nẵng</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: sticky;
+            top: 0;
+            background: #222;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00c6ff;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        /* CARD */
+        .card {
+            background: white;
+            margin: 20px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .card img:hover {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        /* TITLE */
+        h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        /* CONTACT BOX */
+        .contact {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0072ff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌴 Khám phá Đà Nẵng</h1>
+    <p>Thành phố đáng sống nhất Việt Nam</p>
+</header>
+
+<nav>
+    <a href="#diadiem">Địa điểm</a>
+    <a href="#amthuc">Ẩm thực</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<!-- ĐỊA ĐIỂM -->
+<div class="container" id="diadiem">
+    <h2>📍 Địa điểm nổi bật</h2>
+
+    <div class="card">
+        <img src="Bà-Nà-2.jpg" class="bana">
+        <div class="card-content">
+            <h3>Bà Nà Hills</h3>
+            <p>Cầu Vàng nổi tiếng và khí hậu mát mẻ quanh năm.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="bien-my-khe11-1270.jpg">
+        <div class="card-content">
+            <h3>Bãi biển Mỹ Khê</h3>
+            <p>Bãi biển đẹp với nước xanh trong và cát trắng.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="da-nang-thanh-pho-cua-nhung-cay-cau-07.jpg">
+        <div class="card-content">
+            <h3>Cầu Rồng</h3>
+            <p>Biểu tượng của Đà Nẵng, phun lửa vào cuối tuần.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ẨM THỰC -->
+<div class="container" id="amthuc">
+    <h2>🍜 Ẩm thực</h2>
+
+    <div class="card">
+        <img src="cach-thuong-thuc-mot-to-mi-quang-dung-dieu-nguoi-da-nang.jpg">
+       <div class="card-content">
+            <h3>Mì Quảng</h3>
+            <p>Món ăn đặc trưng với hương vị đậm đà.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="hinhanhchaca.jpg">
+        <div class="card-content">
+            <h3>Bún chả cá</h3>
+            <p>Ngọt thanh từ cá biển tươi.</p>
+        </div>
+    </div>
+</div>
+
+<!-- LIÊN HỆ -->
+<div class="container" id="lienhe">
+    <h2>📞 Liên hệ</h2>
+
+    <div class="card contact">
+        <p>Email: nhatminh@example.com</p>
+        <p>SĐT: 0123 456 789</p>
+        <p>Facebook: Nhật Minh</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 | Nhật Minh 😎</p>
+</footer>
+
+</body>
+</html>
